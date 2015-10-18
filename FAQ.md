@@ -30,3 +30,9 @@ c baz
 002 bar
 c baz
 ```
+
+# How do I correctly process the output of `find -print0`
+
+Use `-RS '\0'`. You can also have Sqawk **output** null-separated strings by using `-ORS '\0'`.
+
+
